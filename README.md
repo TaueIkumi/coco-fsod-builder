@@ -19,8 +19,8 @@ pip install -r requirements.txt
 ```bash
 python split_base_novel.py \
     -i annotations/instances_train2017.json \
-    -b instances_train2017_base.json \
-    -n instances_train2017_novel.json
+    -b annotations/instances_train2017_base.json \
+    -n annotations/instances_train2017_novel.json
 ```
 ## Generate k-shot dataset
 ```bash
